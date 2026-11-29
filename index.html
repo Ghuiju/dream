@@ -5,19 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dream On | Dashboard</title>
   <meta name="description" content="Dashboard do Dream On, app de gestão financeira: saldo, receitas, despesas, transações e sonhos.">
-  <!-- CSS do Tailwind. Arquivo local, funciona sem internet. -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body class="min-h-screen">
-
-  <!-- ================= TOPO ================= -->
   <header class="sticky top-0 z-10 border-b border-line bg-white">
     <div class="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3 sm:px-6">
 
       <a href="index.html" class="font-serif text-xl text-brand">Dream On</a>
 
-      <!-- Menu: no celular desce para a linha de baixo e rola na horizontal -->
       <nav aria-label="Principal" class="order-3 -mx-1 flex w-full gap-1 overflow-x-auto md:order-none md:mx-auto md:w-auto">
         <a href="index.html" class="tab tab-on" aria-current="page">Início</a>
         <a href="#transacoes" class="tab">Transações</a>
@@ -36,10 +32,8 @@
     </div>
   </header>
 
-  <!-- ================= CONTEÚDO ================= -->
   <main class="mx-auto flex max-w-[1200px] flex-col gap-5 px-4 pb-14 pt-6 sm:px-6 sm:pt-8">
 
-    <!-- Título da página -->
     <section class="flex flex-wrap items-end justify-between gap-4">
       <div>
         <p class="text-sm text-muted">Bem-vindo de volta!</p>
@@ -54,7 +48,6 @@
       </div>
     </section>
 
-    <!-- Resumo do mês -->
     <section aria-label="Resumo do mês" class="grid grid-cols-1 gap-4 sm:grid-cols-3">
       <article class="rounded-2xl border border-line bg-white px-5 py-4">
         <p class="text-sm text-muted">Receitas do mês</p>
@@ -79,10 +72,8 @@
       </article>
     </section>
 
-    <!-- Saldo, transações e categorias -->
     <div class="grid grid-cols-1 gap-5 lg:grid-cols-[290px_minmax(0,1fr)_300px]">
 
-      <!-- Saldo -->
       <section class="card order-1" aria-labelledby="t-saldo">
         <h2 id="t-saldo" class="eyebrow">Saldo atual</h2>
         <div class="mx-auto grid h-52 w-52 place-items-center rounded-full bg-donut" role="img" aria-label="Gráfico: 56% economia e 44% despesas">
@@ -98,7 +89,6 @@
         <p class="mt-4 border-t border-line pt-3 text-center text-sm text-muted">Disponível em todas as contas</p>
       </section>
 
-      <!-- Últimas transações -->
       <section id="transacoes" class="card order-3 min-w-0 lg:order-2" aria-labelledby="t-trans">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h2 id="t-trans" class="eyebrow !mb-0">Últimas transações</h2>
@@ -166,7 +156,6 @@
         </table>
       </section>
 
-      <!-- Categorias e sonho -->
       <div class="order-2 flex min-w-0 flex-col gap-5 lg:order-3">
         <section class="card" aria-labelledby="t-cat">
           <h2 id="t-cat" class="eyebrow">Gastos por categoria</h2>
